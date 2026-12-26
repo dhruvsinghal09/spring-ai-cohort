@@ -1,0 +1,12 @@
+spring:
+  server:
+    port: 8080
+  application:
+    name: llm-fundamentals
+
+
+
+llm:
+  api:
+    model: ${LLM_MODEL}
+    key: ${API_KEY}
